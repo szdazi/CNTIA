@@ -1,0 +1,330 @@
+dataset:
+  name: CNTIA Comparative Retrieval Evaluation
+  version: '1.0'
+  description: Exploratory AI-assisted selected evidence labels from CNTIA-IDX-003
+    inventory; common reference for both indexes. Labels are provisional and not exhaustive.
+    Questions are development-informed, not independent held-out validation. Unanswerable
+    means outside indexed scope.
+  baseline_index: CNTIA-IDX-002
+  expanded_index: CNTIA-IDX-003
+  top_k: 5
+queries:
+- query_id: cmp_001
+  technology: kubernetes
+  category: existing
+  question: How can I list Deployment revisions and inspect the configuration of revision
+    2?
+  answerable: true
+  relevant_chunk_ids:
+  - 1a633ed1bbd12c0b2b7054947b468ed39c36a41fefd4ac126e3244d1d0418fea
+  - 1cc597772ae69a95cd0b9a629bb00459eeea3f58cf2eaad2bb02ba2c8c826780
+  - 4f2d2f804f3580eaf3dcc07eba37f2889e9f95bc796602499946e82f0331920e
+  relevance_criteria: Rollout history and revision-specific inspection.
+  reference_chunks:
+  - kubernetes_deployments:40
+  - kubernetes_deployments:41
+  - kubernetes_deployments:53
+- query_id: cmp_002
+  technology: kubernetes
+  category: existing
+  question: How can I batch several Deployment changes without starting a rollout
+    for each change?
+  answerable: true
+  relevant_chunk_ids:
+  - 4e0d7a6d6ee0c2a1c16dd925e6764f9a480819c50af98886906e7ac0b0ecf620
+  - ce1db469c157f5f9fb028c0bc726ec9838b482a2bc4141742d11249e6ab73c36
+  - 4f2d2f804f3580eaf3dcc07eba37f2889e9f95bc796602499946e82f0331920e
+  - e427af7c862894e6fc6c0704af434fd7fc7f192550ea06066f22ace05a6fc28c
+  - 00010609793e5ecdbda916a3bfe6a833d9c8ec10923f5a5ea100409664e14ae4
+  - 8c699faa2922d03e53342209043037789595c6ea2216af788f2dec0f26b0e2ca
+  relevance_criteria: Pause, update and resume rollout.
+  reference_chunks:
+  - kubernetes_deployments:3
+  - kubernetes_deployments:52
+  - kubernetes_deployments:53
+  - kubernetes_deployments:54
+  - kubernetes_deployments:55
+  - kubernetes_deployments:87
+- query_id: cmp_003
+  technology: kubernetes
+  category: existing
+  question: Can the same Pod UID move to another node after its original node fails?
+  answerable: true
+  relevant_chunk_ids:
+  - d63ffa6fc1eb7debdc076c24a6cca15d878e95705c00e01f6f3bb71775385a0b
+  - 7d33e450cc06e7a0660dfd3650a577b1e5909fd4c1cad1d2602c08a41c2fa122
+  - 599b3b6c879ea16201ff27520460f33d1991b03b9890556a7474b6884162ceac
+  - ff3b859e57d8c6f24fb5c42a9830b442aa935e32000e27c94c3c4627d5d05025
+  relevance_criteria: Binding, replacement and distinct UID.
+  reference_chunks:
+  - kubernetes_pod_lifecycle:1
+  - kubernetes_pod_lifecycle:3
+  - kubernetes_pod_lifecycle:4
+  - kubernetes_pod_lifecycle:5
+- query_id: cmp_004
+  technology: kubernetes
+  category: existing
+  question: What does ProgressDeadlineExceeded mean for a Deployment and how is its
+    deadline configured?
+  answerable: true
+  relevant_chunk_ids:
+  - 8bc8df682eac6e933961e1b0ec8bea9e0ef2dfb695b7a6e66d03a11d5c716eb1
+  - 551cd0c4fe8577ff8490fa49f50950275cb3d7f67cfe6914a59c333f4e7be3be
+  - 54547651590a05057a846ebbf1e966573dd4fd037297c3829dc2d00672d3c563
+  - 961a100843330f172e93093d5e9fbbee5ba83c3fadcdd5ea671c1aa99e6f1d43
+  - ef27891fb07c6f40316f62ab070ac3fabd091557bb16bfe5d785fb1a86ffe591
+  relevance_criteria: Stalled rollout, deadline field and status condition.
+  reference_chunks:
+  - kubernetes_deployments:62
+  - kubernetes_deployments:63
+  - kubernetes_deployments:67
+  - kubernetes_deployments:69
+  - kubernetes_deployments:83
+- query_id: cmp_005
+  technology: kubernetes
+  category: expanded
+  question: My application container restarted; which kubectl option retrieves its
+    earlier instance output?
+  answerable: true
+  relevant_chunk_ids:
+  - 6064e7357898d79006eb67988f495b45d8c68e89cb9c646a2b789de973e045c0
+  relevance_criteria: Previous-instance logs, not termination messages.
+  reference_chunks:
+  - kubernetes_logging_architecture:3
+- query_id: cmp_006
+  technology: kubernetes
+  category: expanded
+  question: Why should application logs be stored independently of Pods and nodes?
+  answerable: true
+  relevant_chunk_ids:
+  - 8c88658a6af499c099bfcec61def34f8d965e04f38df3c3eb62b24b193f29efa
+  - 4948271010fb2c8ba5d0af5c72f036f7c4898e0b12c62301b62971413d112887
+  - 68ac99782fb887b1ee116eb50b53ad4bc0fd2ae1fcb4e3e195a5664dcb1b3bec
+  - 17eb2903ee977d5316e3482219e1a82aa35f485539006575a4a8f57c34945bd4
+  relevance_criteria: Log survival and independent backend.
+  reference_chunks:
+  - kubernetes_logging_architecture:0
+  - kubernetes_logging_architecture:1
+  - kubernetes_logging_architecture:6
+  - kubernetes_logging_architecture:16
+- query_id: cmp_007
+  technology: kubernetes
+  category: expanded
+  question: Why does a Pod show insufficient cpu in FailedScheduling events even when
+    nodes appear idle?
+  answerable: true
+  relevant_chunk_ids:
+  - 44f024bb7db3809d93c19c5db423b2697c531ea59633627b68f37cd0b896d63b
+  - b500ac6819e77c4e98871f3ed46a7d95a2608781e65ad90188fb43d359d23871
+  - 6ad0f2980c1df7c93bb26bb6a259f5977f2f421c2981a48b079cf9dcd14ff58c
+  - c886af3f6d0f657b63a5838770120cae272d1554dea001c1b3bb4c4d92f05adb
+  - dbd7730c93a8ef5f03212e0c9a399d7feb284b9d2e973dfd3d5c159881ec206a
+  - 2b9cfaefa7342fafce67632202ff81a5ecd35d235c2175d28b4a7c7ad3ebabf1
+  - 317845424669d009f3fc853c7be6985a0904bbef653cb91ac7ac8b7f916f37fb
+  relevance_criteria: Scheduling uses resource requests and allocatable capacity.
+  reference_chunks:
+  - kubernetes_resource_management:1
+  - kubernetes_resource_management:18
+  - kubernetes_resource_management:44
+  - kubernetes_resource_management:45
+  - kubernetes_resource_management:48
+  - kubernetes_debug_pods:3
+  - kubernetes_debug_pods:4
+- query_id: cmp_008
+  technology: kubernetes
+  category: expanded
+  question: How do I inspect the status and exit code of an init container that never
+    completes?
+  answerable: true
+  relevant_chunk_ids:
+  - eb3eb621bc321b932b3a77278b604c5617fece8c2d7945118d86202a9b55b5dd
+  - 6f3bc048f2a8ed9b66f936e112eb5321e97a81dcd1cba0d8d318a43723e0f302
+  - 8b557ae45563a5d78016804ad84ae612642204e2cc15d2e1447bb233aece8b26
+  - b189060835155d7766238fe68c9491e6b201a0f7fedaa6e462f6455cb62f6ac4
+  relevance_criteria: Pod describe and initContainerStatuses.
+  reference_chunks:
+  - kubernetes_debug_init_containers:3
+  - kubernetes_debug_init_containers:4
+  - kubernetes_debug_init_containers:5
+  - kubernetes_pod_lifecycle:12
+- query_id: cmp_009
+  technology: kubernetes
+  category: expanded
+  question: How do soft eviction thresholds differ from hard thresholds in their grace
+    periods?
+  answerable: true
+  relevant_chunk_ids:
+  - b5f0810629e5e719bed08a1220c52ad5b13fe58a6e42f03c936aa7656045c1f9
+  - 49fd05a07e9158477921bd4579554cb0373bee06760c0317f0ad197c1865f764
+  - 87b6d372523561352c1fa463cc4882946e388f4a4b64702068330af297a493a1
+  - c7c3ad3fd0e5fd81f73e9472863b7acd74eb4df2be4d9d9d1141babc2af736ad
+  relevance_criteria: Threshold duration and termination grace.
+  reference_chunks:
+  - kubernetes_node_pressure_eviction:1
+  - kubernetes_node_pressure_eviction:17
+  - kubernetes_node_pressure_eviction:18
+  - kubernetes_node_pressure_eviction:19
+- query_id: cmp_010
+  technology: kubernetes
+  category: expanded
+  question: How does kubelet choose which Pods to evict when reclaiming resources
+    is insufficient?
+  answerable: true
+  relevant_chunk_ids:
+  - b2a978d18429656932b478241de6dc95783bb27e18c73218d654feb9d4979503
+  - 031ae85cac7fef3b2c71a5f0b9a7ae8568c4e409f85d7baa5b63e89ec0bd2433
+  - 732b696a93c15ed0cf35efcbdfeab4dd75fc4c20c690feaa3127d1c457c82261
+  relevance_criteria: Requests, priority and relative usage.
+  reference_chunks:
+  - kubernetes_node_pressure_eviction:27
+  - kubernetes_node_pressure_eviction:28
+  - kubernetes_node_pressure_eviction:29
+- query_id: cmp_011
+  technology: kubernetes
+  category: expanded
+  question: Can Kubernetes use the last log output as a termination message when the
+    termination file is empty and the container fails?
+  answerable: true
+  relevant_chunk_ids:
+  - 8609cad8d4cc52be9417640f542238029e9fdc7cc0ac8eceaf832a66acb62093
+  relevance_criteria: FallbackToLogsOnError and output limit.
+  reference_chunks:
+  - kubernetes_termination_messages:7
+- query_id: cmp_012
+  technology: kubernetes
+  category: expanded
+  question: Why can a TCP health probe not use a Service name as its host?
+  answerable: true
+  relevant_chunk_ids:
+  - dbfc2be74a7af2351fac5a7a9f9686bcd187d0b55278e1a3fc67d1c8ac2475c9
+  relevance_criteria: Connection originates at node.
+  reference_chunks:
+  - kubernetes_container_probes:23
+- query_id: cmp_013
+  technology: kubernetes
+  category: cross_document
+  question: A new Deployment stalls because its application takes a long time to initialize.
+    How can startup and readiness probes help explain and prevent this?
+  answerable: true
+  relevant_chunk_ids:
+  - 8bc8df682eac6e933961e1b0ec8bea9e0ef2dfb695b7a6e66d03a11d5c716eb1
+  - cdb051612444ff6394dad032592cd1ef4e18c6a824fa358b286d44e6b27174ac
+  - ef27891fb07c6f40316f62ab070ac3fabd091557bb16bfe5d785fb1a86ffe591
+  - 4022cbdc4936a54aad023fc7728a3048bda46e5750f647518b713f9f20ba8f54
+  - d2e7cdcf9ecab0d77e65ad58a527a27a88494a7bfdc391fab3f5713beb5494a7
+  - 0acbf1be925608658b99c339e00a7d182e903d7c6d66b4ba9707e133ab0ef354
+  - 270313f82b82080101496f71a9a70d6bbd1273b09ce5e015ceadae414f614217
+  - 60d4fda2f53b049a57de33ed55a2a2def19243a8b5c2362843498d49027413c5
+  - 87a64cb8b602fe5b6283e7262334eabda0ebb8e9af2a1473fd2ffa45b1f99db0
+  - 1f571159d5c4ae8245e063bf6eff5974b2b90dd228cd4b89ce0cd2708f0e8335
+  relevance_criteria: Deployment readiness failures; startup gating and readiness
+    traffic.
+  reference_chunks:
+  - kubernetes_deployments:62
+  - kubernetes_deployments:60
+  - kubernetes_deployments:83
+  - kubernetes_container_probes:2
+  - kubernetes_container_probes:5
+  - kubernetes_container_probes:6
+  - kubernetes_container_probes:8
+  - kubernetes_container_probes:9
+  - kubernetes_pod_lifecycle:60
+  - kubernetes_pod_lifecycle:62
+- query_id: cmp_014
+  technology: kubernetes
+  category: cross_document
+  question: A container repeatedly exits with OOMKilled. How can I inspect the reason
+    and distinguish a memory limit kill from node-wide eviction?
+  answerable: true
+  relevant_chunk_ids:
+  - b3d46466e20185c58c5d3f8bd1b3f3eee454050638a868ecba2bdd12721ec556
+  - f33a995364d2469e5fe3784c50661701f68b83ca9b02bbab1225f6ecac9b2c2e
+  - 65e5bfcbfc5a6171c96b3a9c87d754fd7abf851627f4cf1b2c89a0ebbc189588
+  - e5f8563176fbc3dde35ef70296ea689317178e6ab3412d78833bea51704c71f2
+  - 0068c654b2c88cda269323390f9e286e3b3fd8f0d15b03ddadc2a6a1a2faff8d
+  - 2cc0f8b32d149851729a72ee149a2c2764176b27467f9889f1bed47a00627445
+  - 88367b5541edc91a8ab25855d4b0bd0f30b3516a7d4693474cc306db2d5863ce
+  - dabaeece10d61ea05131938c4a2c7d2f392105e7dada9992b3e0d15d68fef037
+  - e59d5d527d1d5d343b63c9461fb818422ad69cf1a4c330268aeea78c69a8eb78
+  - b189060835155d7766238fe68c9491e6b201a0f7fedaa6e462f6455cb62f6ac4
+  relevance_criteria: Status inspection, memory limits and eviction distinction.
+  reference_chunks:
+  - kubernetes_resource_management:2
+  - kubernetes_resource_management:20
+  - kubernetes_resource_management:21
+  - kubernetes_resource_management:22
+  - kubernetes_resource_management:50
+  - kubernetes_resource_management:51
+  - kubernetes_resource_management:53
+  - kubernetes_node_pressure_eviction:0
+  - kubernetes_node_pressure_eviction:34
+  - kubernetes_pod_lifecycle:12
+- query_id: cmp_015
+  technology: kubernetes
+  category: cross_document
+  question: A Pod is running but receives no Service traffic. How can I check readiness
+    and whether the Service selector matches the Pods?
+  answerable: true
+  relevant_chunk_ids:
+  - d2e7cdcf9ecab0d77e65ad58a527a27a88494a7bfdc391fab3f5713beb5494a7
+  - 270313f82b82080101496f71a9a70d6bbd1273b09ce5e015ceadae414f614217
+  - 1f571159d5c4ae8245e063bf6eff5974b2b90dd228cd4b89ce0cd2708f0e8335
+  - 50f56163cfa2fb05c2cbdaef76bdbb5a6a1b47526b8c734e7d19362d5c8e9a35
+  - 4fda55f71be927cb6cb47eb2d1a7800a6f446c75027b0e0c42c1c447d0c23019
+  relevance_criteria: Readiness and EndpointSlice/selector checks.
+  reference_chunks:
+  - kubernetes_container_probes:5
+  - kubernetes_container_probes:8
+  - kubernetes_pod_lifecycle:62
+  - kubernetes_debug_pods:12
+  - kubernetes_debug_pods:13
+- query_id: cmp_016
+  technology: kubernetes
+  category: cross_document
+  question: A container is in CrashLoopBackOff. How can I inspect recent Pod events
+    and recover logs from its previous execution?
+  answerable: true
+  relevant_chunk_ids:
+  - a521469ddc9a4113492fcc104886e51bbbd31bd5de90c5890b7380c79904e98e
+  - 131147cf2b7828062eac6c89ca78dc3f46301471b52213d33039be59394ff1d9
+  - 6064e7357898d79006eb67988f495b45d8c68e89cb9c646a2b789de973e045c0
+  - 68ac99782fb887b1ee116eb50b53ad4bc0fd2ae1fcb4e3e195a5664dcb1b3bec
+  relevance_criteria: Describe events and previous logs.
+  reference_chunks:
+  - kubernetes_pod_lifecycle:17
+  - kubernetes_debug_pods:2
+  - kubernetes_logging_architecture:3
+  - kubernetes_logging_architecture:6
+- query_id: cmp_017
+  technology: aws
+  category: out_of_scope
+  question: How do I configure an AWS Lambda function URL with IAM authentication?
+  answerable: false
+  relevant_chunk_ids: []
+  relevance_criteria: No Lambda configuration evidence.
+  reference_chunks: []
+- query_id: cmp_018
+  technology: terraform
+  category: out_of_scope
+  question: How do I import an existing Azure virtual network into Terraform state?
+  answerable: false
+  relevant_chunk_ids: []
+  relevance_criteria: No Terraform import evidence.
+  reference_chunks: []
+- query_id: cmp_019
+  technology: opentelemetry
+  category: out_of_scope
+  question: How do I configure an OpenTelemetry Collector tail sampling processor?
+  answerable: false
+  relevant_chunk_ids: []
+  relevance_criteria: No Collector configuration evidence.
+  reference_chunks: []
+- query_id: cmp_020
+  technology: docker
+  category: out_of_scope
+  question: How do I create a Docker multi-stage build that copies artifacts between
+    stages?
+  answerable: false
+  relevant_chunk_ids: []
+  relevance_criteria: No multi-stage Dockerfile evidence.
+  reference_chunks: []

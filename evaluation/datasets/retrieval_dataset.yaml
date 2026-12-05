@@ -1,0 +1,34 @@
+dataset:
+  name: CNTIA Retrieval Evaluation
+  version: "1.0"
+  description: >
+    Controlled evaluation dataset for testing semantic retrieval
+    across CNTIA technical knowledge domains.
+
+queries:
+  - query_id: k8s_001
+    technology: kubernetes
+    question: "Why does my Kubernetes Pod restart?"
+    relevant_chunk_ids:
+      - demo_kubernetes_crashloop_001
+    answerable: true
+
+  - query_id: k8s_002
+    technology: kubernetes
+    question: "What is the difference between liveness and readiness probes?"
+    relevant_chunk_ids:
+      - demo_kubernetes_probes_001
+    answerable: true
+
+  - query_id: docker_001
+    technology: docker
+    question: "How do Docker containers relate to images?"
+    relevant_chunk_ids:
+      - demo_docker_images_001
+    answerable: true
+
+  - query_id: aws_001
+    technology: aws
+    question: "How do I configure an AWS Lambda function?"
+    relevant_chunk_ids: []
+    answerable: false

@@ -1,0 +1,33 @@
+{
+  "verification_id": "CNTIA-CORRECTIVE-Q04",
+  "timestamp": "2026-11-24T19:06:55.043720+00:00",
+  "model": "qwen2.5-coder:7b",
+  "generation_options": {},
+  "elapsed_seconds": 297.06399230299576,
+  "pipeline_result": {
+    "question": "My Pod keeps restarting. Should I drain the node?",
+    "scope_assessment": {
+      "status": "supported",
+      "reason": "Supported technology terminology detected.",
+      "supported_technologies": [
+        "kubernetes"
+      ],
+      "unsupported_technologies": []
+    },
+    "status": "passed_checks",
+    "validation": {
+      "performed": true,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "cited_evidence_ids": [
+        1,
+        3
+      ],
+      "cited_urls": [],
+      "detected_operational_risks": []
+    },
+    "retrieved_chunk_count": 5,
+    "source_reference_count": 5
+  }
+}

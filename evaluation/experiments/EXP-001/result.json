@@ -1,0 +1,33 @@
+{
+  "experiment_id": "EXP-001",
+  "evaluation_id": "CNTIA-EVAL-001",
+  "status": "completed",
+  "started_at": "2026-11-24T13:13:45.847964+00:00",
+  "completed_at": "2026-11-24T13:17:07.458073+00:00",
+  "prompt_version": "baseline",
+  "question_checksum": "2a16d4c434dd7d21276f0419e9b2d23a0dc7d5b85ed6782eb4b41de7adccae9b",
+  "prompt_checksum": "d9a094781866476a60162437584a437ca8e1fd632ffb546ed71dc81af32830e8",
+  "answer_checksum": "59395cf90c8b2675519507f9e62f4f375ac80eeec74e9f5f3fb0eeb1453c18b8",
+  "model": "qwen2.5:3b",
+  "requested_model": "qwen2.5:3b",
+  "generation_options": {
+    "temperature": 0.0,
+    "seed": 42,
+    "num_predict": 1200,
+    "num_ctx": 4096
+  },
+  "metrics": {
+    "elapsed_seconds": 201.60991778700554,
+    "total_duration_seconds": 201.607258479,
+    "load_duration_seconds": 0.007268472,
+    "prompt_eval_count": 1188,
+    "prompt_eval_duration_seconds": 22.474188,
+    "generated_tokens": 1045,
+    "generation_duration_seconds": 179.107699,
+    "tokens_per_second": 5.834478393918734,
+    "done_reason": "stop"
+  },
+  "quality_assessment": {
+    "status": "pending_review"
+  }
+}

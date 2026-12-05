@@ -1,0 +1,1941 @@
+{
+  "dataset": {
+    "name": "CNTIA Comparative Retrieval Evaluation",
+    "version": "1.0",
+    "description": "Exploratory AI-assisted selected evidence labels from CNTIA-IDX-003 inventory; common reference for both indexes. Labels are provisional and not exhaustive. Questions are development-informed, not independent held-out validation. Unanswerable means outside indexed scope.",
+    "baseline_index": "CNTIA-IDX-002",
+    "expanded_index": "CNTIA-IDX-003",
+    "top_k": 5
+  },
+  "top_k": 5,
+  "indexes": {
+    "CNTIA-IDX-002": {
+      "index_id": "CNTIA-IDX-002",
+      "chunk_count": 159,
+      "summary": {
+        "question_count": 16,
+        "precision_at_k": 0.2,
+        "recall_at_k": 0.19479166666666667,
+        "mrr": 0.515625,
+        "hit_rate_at_k": 0.5625,
+        "mean_relevant_source_count": 0.625,
+        "mean_latency_seconds": 0.04900971593633585
+      },
+      "category_summary": {
+        "existing": {
+          "question_count": 4,
+          "precision_at_k": 0.45,
+          "recall_at_k": 0.5041666666666667,
+          "mrr": 1.0,
+          "hit_rate_at_k": 1,
+          "mean_relevant_source_count": 1,
+          "mean_latency_seconds": 0.04666933149928809
+        },
+        "expanded": {
+          "question_count": 8,
+          "precision_at_k": 0.025,
+          "recall_at_k": 0.03125,
+          "mrr": 0.03125,
+          "hit_rate_at_k": 0.125,
+          "mean_relevant_source_count": 0.125,
+          "mean_latency_seconds": 0.042931066123856
+        },
+        "cross_document": {
+          "question_count": 4,
+          "precision_at_k": 0.3,
+          "recall_at_k": 0.2125,
+          "mrr": 1.0,
+          "hit_rate_at_k": 1,
+          "mean_relevant_source_count": 1.25,
+          "mean_latency_seconds": 0.06350739999834332
+        }
+      },
+      "query_results": [
+        {
+          "query_id": "cmp_001",
+          "question": "How can I list Deployment revisions and inspect the configuration of revision 2?",
+          "category": "existing",
+          "answerable": true,
+          "available_relevant_chunks": 3,
+          "total_labelled_relevant_chunks": 3,
+          "precision_at_k": 0.2,
+          "recall_at_k": 0.3333333333333333,
+          "reciprocal_rank": 1.0,
+          "hit": 1,
+          "relevant_source_count": 1,
+          "latency_seconds": 0.056836066010873765,
+          "retrieved_chunks": [
+            {
+              "chunk_id": "1a633ed1bbd12c0b2b7054947b468ed39c36a41fefd4ac126e3244d1d0418fea",
+              "distance": 0.2842441201210022,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            },
+            {
+              "chunk_id": "f7ebee179b3e5e5c719860be1d6ccaa696c52bca1ba001e0932bceab9c98e157",
+              "distance": 0.2843170762062073,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            },
+            {
+              "chunk_id": "4bcbdd9dcd18dd692440287589ba2ebef038f839931dd921b4dbe2b54eea4984",
+              "distance": 0.3046654462814331,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            },
+            {
+              "chunk_id": "8d0aa07f193f71e97a40b50fb1b005a85c4f173f2bc4fd2da6aa5a57a94851fa",
+              "distance": 0.3295971155166626,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            },
+            {
+              "chunk_id": "e1fc3946b777f4ec9a8336f795baf841ebfb67103eb5e997a156dfafb01befbb",
+              "distance": 0.3300970792770386,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            }
+          ]
+        },
+        {
+          "query_id": "cmp_002",
+          "question": "How can I batch several Deployment changes without starting a rollout for each change?",
+          "category": "existing",
+          "answerable": true,
+          "available_relevant_chunks": 6,
+          "total_labelled_relevant_chunks": 6,
+          "precision_at_k": 0.4,
+          "recall_at_k": 0.3333333333333333,
+          "reciprocal_rank": 1.0,
+          "hit": 1,
+          "relevant_source_count": 1,
+          "latency_seconds": 0.0434107749897521,
+          "retrieved_chunks": [
+            {
+              "chunk_id": "ce1db469c157f5f9fb028c0bc726ec9838b482a2bc4141742d11249e6ab73c36",
+              "distance": 0.27602481842041016,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            },
+            {
+              "chunk_id": "4e0d7a6d6ee0c2a1c16dd925e6764f9a480819c50af98886906e7ac0b0ecf620",
+              "distance": 0.29699277877807617,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            },
+            {
+              "chunk_id": "84b77b43d9e4e42adb9a7d772b3ed760a99d18f9f2a68744b1f31174696b6a28",
+              "distance": 0.30553603172302246,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            },
+            {
+              "chunk_id": "1a633ed1bbd12c0b2b7054947b468ed39c36a41fefd4ac126e3244d1d0418fea",
+              "distance": 0.3130764961242676,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            },
+            {
+              "chunk_id": "eb4c9ccaede32aedabc315cb377b39dd321880091ecd4b0be6675626e9bdab6d",
+              "distance": 0.31453937292099,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            }
+          ]
+        },
+        {
+          "query_id": "cmp_003",
+          "question": "Can the same Pod UID move to another node after its original node fails?",
+          "category": "existing",
+          "answerable": true,
+          "available_relevant_chunks": 4,
+          "total_labelled_relevant_chunks": 4,
+          "precision_at_k": 0.6,
+          "recall_at_k": 0.75,
+          "reciprocal_rank": 1.0,
+          "hit": 1,
+          "relevant_source_count": 1,
+          "latency_seconds": 0.0422144919866696,
+          "retrieved_chunks": [
+            {
+              "chunk_id": "d63ffa6fc1eb7debdc076c24a6cca15d878e95705c00e01f6f3bb71775385a0b",
+              "distance": 0.28381842374801636,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "ff3b859e57d8c6f24fb5c42a9830b442aa935e32000e27c94c3c4627d5d05025",
+              "distance": 0.29113876819610596,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "599b3b6c879ea16201ff27520460f33d1991b03b9890556a7474b6884162ceac",
+              "distance": 0.2958143353462219,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "43b0bf03c0d8eae48910fd42f80dea6391caae6c3224dbd587494e0a5527ff9f",
+              "distance": 0.3199502229690552,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "7bf0dcaaa1e12d8e4814fc9d6262ef2c618666c30dea09197a1204a15a90b85c",
+              "distance": 0.33654510974884033,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            }
+          ]
+        },
+        {
+          "query_id": "cmp_004",
+          "question": "What does ProgressDeadlineExceeded mean for a Deployment and how is its deadline configured?",
+          "category": "existing",
+          "answerable": true,
+          "available_relevant_chunks": 5,
+          "total_labelled_relevant_chunks": 5,
+          "precision_at_k": 0.6,
+          "recall_at_k": 0.6,
+          "reciprocal_rank": 1.0,
+          "hit": 1,
+          "relevant_source_count": 1,
+          "latency_seconds": 0.0442159930098569,
+          "retrieved_chunks": [
+            {
+              "chunk_id": "ef27891fb07c6f40316f62ab070ac3fabd091557bb16bfe5d785fb1a86ffe591",
+              "distance": 0.1532025933265686,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            },
+            {
+              "chunk_id": "551cd0c4fe8577ff8490fa49f50950275cb3d7f67cfe6914a59c333f4e7be3be",
+              "distance": 0.2570289969444275,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            },
+            {
+              "chunk_id": "8bc8df682eac6e933961e1b0ec8bea9e0ef2dfb695b7a6e66d03a11d5c716eb1",
+              "distance": 0.25975918769836426,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            },
+            {
+              "chunk_id": "202db700ade1ff20b13f091d6760c702d753cad47b87ff482cd926992f0f862c",
+              "distance": 0.27292561531066895,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            },
+            {
+              "chunk_id": "11388363057715b70d3b7a75279a9531f9125f99e2583d918278683cf36a202b",
+              "distance": 0.2738443613052368,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            }
+          ]
+        },
+        {
+          "query_id": "cmp_005",
+          "question": "My application container restarted; which kubectl option retrieves its earlier instance output?",
+          "category": "expanded",
+          "answerable": true,
+          "available_relevant_chunks": 0,
+          "total_labelled_relevant_chunks": 1,
+          "precision_at_k": 0.0,
+          "recall_at_k": 0.0,
+          "reciprocal_rank": 0.0,
+          "hit": 0,
+          "relevant_source_count": 0,
+          "latency_seconds": 0.04201211499457713,
+          "retrieved_chunks": [
+            {
+              "chunk_id": "420d28bf95d568fc2000acb233dd5457c8b3a36915ccb3675dc238a123b8ff8b",
+              "distance": 0.2487162947654724,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "42fde7bb4c54234df5b1c94907854c63612275cb0b435e2cbb9c594c63cfe43f",
+              "distance": 0.2504040002822876,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "b189060835155d7766238fe68c9491e6b201a0f7fedaa6e462f6455cb62f6ac4",
+              "distance": 0.25263792276382446,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "1def0cb7aa0928faf4284a7a9f2498205e5d250a297329e5df1b17f76da70d53",
+              "distance": 0.255051851272583,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "5dc3cfb9ccffe3a1625717b2e29dc4c240f849cdf91de3f5a71de3246a5ddfb9",
+              "distance": 0.26166725158691406,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            }
+          ]
+        },
+        {
+          "query_id": "cmp_006",
+          "question": "Why should application logs be stored independently of Pods and nodes?",
+          "category": "expanded",
+          "answerable": true,
+          "available_relevant_chunks": 0,
+          "total_labelled_relevant_chunks": 4,
+          "precision_at_k": 0.0,
+          "recall_at_k": 0.0,
+          "reciprocal_rank": 0.0,
+          "hit": 0,
+          "relevant_source_count": 0,
+          "latency_seconds": 0.04488398600369692,
+          "retrieved_chunks": [
+            {
+              "chunk_id": "d63ffa6fc1eb7debdc076c24a6cca15d878e95705c00e01f6f3bb71775385a0b",
+              "distance": 0.33907949924468994,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "599b3b6c879ea16201ff27520460f33d1991b03b9890556a7474b6884162ceac",
+              "distance": 0.3685067892074585,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "ff3b859e57d8c6f24fb5c42a9830b442aa935e32000e27c94c3c4627d5d05025",
+              "distance": 0.37602776288986206,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "dbef5382cd92c00cc0102e95f16920a58bc0bca9e9a39a39513a730a628ac3fc",
+              "distance": 0.38670188188552856,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            },
+            {
+              "chunk_id": "c2ff705ce3610e755c2ed0c3cdfd78cb6281ae200432b693d4a4193f7eb4ae20",
+              "distance": 0.3873642683029175,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            }
+          ]
+        },
+        {
+          "query_id": "cmp_007",
+          "question": "Why does a Pod show insufficient cpu in FailedScheduling events even when nodes appear idle?",
+          "category": "expanded",
+          "answerable": true,
+          "available_relevant_chunks": 0,
+          "total_labelled_relevant_chunks": 7,
+          "precision_at_k": 0.0,
+          "recall_at_k": 0.0,
+          "reciprocal_rank": 0.0,
+          "hit": 0,
+          "relevant_source_count": 0,
+          "latency_seconds": 0.04197518600267358,
+          "retrieved_chunks": [
+            {
+              "chunk_id": "599b3b6c879ea16201ff27520460f33d1991b03b9890556a7474b6884162ceac",
+              "distance": 0.25508439540863037,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "0d1db8c239c401b083065ecdb5d6b173e17164ca2c6b03b05b923a39ee32162e",
+              "distance": 0.27356040477752686,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "f9832e5725347456dc1611b5ce7fd7378344badf9f564c712dc72df2721c13b2",
+              "distance": 0.2820172905921936,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "ce0bb61f07fdf6f0f293c4bc2d8d5d9038eae81220c9d12a17550da3f085d3fb",
+              "distance": 0.28268545866012573,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "7bf0dcaaa1e12d8e4814fc9d6262ef2c618666c30dea09197a1204a15a90b85c",
+              "distance": 0.28270888328552246,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            }
+          ]
+        },
+        {
+          "query_id": "cmp_008",
+          "question": "How do I inspect the status and exit code of an init container that never completes?",
+          "category": "expanded",
+          "answerable": true,
+          "available_relevant_chunks": 1,
+          "total_labelled_relevant_chunks": 4,
+          "precision_at_k": 0.2,
+          "recall_at_k": 0.25,
+          "reciprocal_rank": 0.25,
+          "hit": 1,
+          "relevant_source_count": 1,
+          "latency_seconds": 0.041443356007221155,
+          "retrieved_chunks": [
+            {
+              "chunk_id": "22f57b789a8cc40762aa26a930e3b73d925642c01e797bb109afee04954661b1",
+              "distance": 0.31146740913391113,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            },
+            {
+              "chunk_id": "6df02f3a33ef23900f522b0580452b288cfe094d941f36eb0a69353ac8cdf351",
+              "distance": 0.3161417841911316,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "cf600b1a0ceaeecddd96a8ab032f2fc2a1234b8e247db05b93b337a40dcacd9f",
+              "distance": 0.3195151090621948,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "b189060835155d7766238fe68c9491e6b201a0f7fedaa6e462f6455cb62f6ac4",
+              "distance": 0.3256920576095581,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "42fde7bb4c54234df5b1c94907854c63612275cb0b435e2cbb9c594c63cfe43f",
+              "distance": 0.3260257840156555,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            }
+          ]
+        },
+        {
+          "query_id": "cmp_009",
+          "question": "How do soft eviction thresholds differ from hard thresholds in their grace periods?",
+          "category": "expanded",
+          "answerable": true,
+          "available_relevant_chunks": 0,
+          "total_labelled_relevant_chunks": 4,
+          "precision_at_k": 0.0,
+          "recall_at_k": 0.0,
+          "reciprocal_rank": 0.0,
+          "hit": 0,
+          "relevant_source_count": 0,
+          "latency_seconds": 0.040162994991987944,
+          "retrieved_chunks": [
+            {
+              "chunk_id": "41fc0f938dcc46fd5e7060e156a372cc87f49e2a9c0beaf36b64f189ce91ed3d",
+              "distance": 0.4465603828430176,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "4efdfeeb5761d814e43b7c378bff5e0ebf241c2759af1ccf753859ea06fbcb55",
+              "distance": 0.4530087113380432,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "017359f982bcb497bba74b8af635808678875806d02354d20df1c2e9a06c425e",
+              "distance": 0.45695698261260986,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "1a5f22358f0faf532b4bdbf183ef2e5d527070d5c520d06c9fb3f80f6c3b3423",
+              "distance": 0.4753202199935913,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "a286e5aead70175fd6224352268e360653c84e66f3395cc929bbb61ab086037d",
+              "distance": 0.48192065954208374,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            }
+          ]
+        },
+        {
+          "query_id": "cmp_010",
+          "question": "How does kubelet choose which Pods to evict when reclaiming resources is insufficient?",
+          "category": "expanded",
+          "answerable": true,
+          "available_relevant_chunks": 0,
+          "total_labelled_relevant_chunks": 3,
+          "precision_at_k": 0.0,
+          "recall_at_k": 0.0,
+          "reciprocal_rank": 0.0,
+          "hit": 0,
+          "relevant_source_count": 0,
+          "latency_seconds": 0.03767436799535062,
+          "retrieved_chunks": [
+            {
+              "chunk_id": "0d1db8c239c401b083065ecdb5d6b173e17164ca2c6b03b05b923a39ee32162e",
+              "distance": 0.23249024152755737,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "017359f982bcb497bba74b8af635808678875806d02354d20df1c2e9a06c425e",
+              "distance": 0.23330044746398926,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "a286e5aead70175fd6224352268e360653c84e66f3395cc929bbb61ab086037d",
+              "distance": 0.25177401304244995,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "599b3b6c879ea16201ff27520460f33d1991b03b9890556a7474b6884162ceac",
+              "distance": 0.2542741298675537,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "43b0bf03c0d8eae48910fd42f80dea6391caae6c3224dbd587494e0a5527ff9f",
+              "distance": 0.26174765825271606,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            }
+          ]
+        },
+        {
+          "query_id": "cmp_011",
+          "question": "Can Kubernetes use the last log output as a termination message when the termination file is empty and the container fails?",
+          "category": "expanded",
+          "answerable": true,
+          "available_relevant_chunks": 0,
+          "total_labelled_relevant_chunks": 1,
+          "precision_at_k": 0.0,
+          "recall_at_k": 0.0,
+          "reciprocal_rank": 0.0,
+          "hit": 0,
+          "relevant_source_count": 0,
+          "latency_seconds": 0.048361087989178486,
+          "retrieved_chunks": [
+            {
+              "chunk_id": "b189060835155d7766238fe68c9491e6b201a0f7fedaa6e462f6455cb62f6ac4",
+              "distance": 0.2372991442680359,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "ae11294fa5a04a9428853a97a05efea6dc9998791c0947871cafad1f3594b257",
+              "distance": 0.25112617015838623,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "f9832e5725347456dc1611b5ce7fd7378344badf9f564c712dc72df2721c13b2",
+              "distance": 0.27893275022506714,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "b2e387410930e0debe518951a39944c1031230e1c14d4ee3946eaeb2651b5cc6",
+              "distance": 0.284747838973999,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "43b0bf03c0d8eae48910fd42f80dea6391caae6c3224dbd587494e0a5527ff9f",
+              "distance": 0.28523868322372437,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            }
+          ]
+        },
+        {
+          "query_id": "cmp_012",
+          "question": "Why can a TCP health probe not use a Service name as its host?",
+          "category": "expanded",
+          "answerable": true,
+          "available_relevant_chunks": 0,
+          "total_labelled_relevant_chunks": 1,
+          "precision_at_k": 0.0,
+          "recall_at_k": 0.0,
+          "reciprocal_rank": 0.0,
+          "hit": 0,
+          "relevant_source_count": 0,
+          "latency_seconds": 0.04693543500616215,
+          "retrieved_chunks": [
+            {
+              "chunk_id": "5ac688d9ed7278741406703daf227ba570eabd356500e6cef5595deddfa9e4fc",
+              "distance": 0.39698195457458496,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            },
+            {
+              "chunk_id": "4d79a40826509c25360b5cacecee1feaa9ff79911dfb18dd29a8aa372e0bafe9",
+              "distance": 0.42938387393951416,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "4efdfeeb5761d814e43b7c378bff5e0ebf241c2759af1ccf753859ea06fbcb55",
+              "distance": 0.46154987812042236,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "1f571159d5c4ae8245e063bf6eff5974b2b90dd228cd4b89ce0cd2708f0e8335",
+              "distance": 0.46894025802612305,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "87a64cb8b602fe5b6283e7262334eabda0ebb8e9af2a1473fd2ffa45b1f99db0",
+              "distance": 0.4874383211135864,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            }
+          ]
+        },
+        {
+          "query_id": "cmp_013",
+          "question": "A new Deployment stalls because its application takes a long time to initialize. How can startup and readiness probes help explain and prevent this?",
+          "category": "cross_document",
+          "answerable": true,
+          "available_relevant_chunks": 5,
+          "total_labelled_relevant_chunks": 10,
+          "precision_at_k": 0.6,
+          "recall_at_k": 0.3,
+          "reciprocal_rank": 1.0,
+          "hit": 1,
+          "relevant_source_count": 2,
+          "latency_seconds": 0.050463082996429875,
+          "retrieved_chunks": [
+            {
+              "chunk_id": "87a64cb8b602fe5b6283e7262334eabda0ebb8e9af2a1473fd2ffa45b1f99db0",
+              "distance": 0.23515307903289795,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "1f571159d5c4ae8245e063bf6eff5974b2b90dd228cd4b89ce0cd2708f0e8335",
+              "distance": 0.25524282455444336,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "4efdfeeb5761d814e43b7c378bff5e0ebf241c2759af1ccf753859ea06fbcb55",
+              "distance": 0.25814735889434814,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "8bc8df682eac6e933961e1b0ec8bea9e0ef2dfb695b7a6e66d03a11d5c716eb1",
+              "distance": 0.27846264839172363,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            },
+            {
+              "chunk_id": "202db700ade1ff20b13f091d6760c702d753cad47b87ff482cd926992f0f862c",
+              "distance": 0.28797197341918945,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            }
+          ]
+        },
+        {
+          "query_id": "cmp_014",
+          "question": "A container repeatedly exits with OOMKilled. How can I inspect the reason and distinguish a memory limit kill from node-wide eviction?",
+          "category": "cross_document",
+          "answerable": true,
+          "available_relevant_chunks": 1,
+          "total_labelled_relevant_chunks": 10,
+          "precision_at_k": 0.2,
+          "recall_at_k": 0.1,
+          "reciprocal_rank": 1.0,
+          "hit": 1,
+          "relevant_source_count": 1,
+          "latency_seconds": 0.10271503499825485,
+          "retrieved_chunks": [
+            {
+              "chunk_id": "b189060835155d7766238fe68c9491e6b201a0f7fedaa6e462f6455cb62f6ac4",
+              "distance": 0.31449639797210693,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "6894ce31f69bb85a00247b7c4664a293c6b5154485fd49dc44b1503cd978250e",
+              "distance": 0.31595760583877563,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "ae11294fa5a04a9428853a97a05efea6dc9998791c0947871cafad1f3594b257",
+              "distance": 0.3246874213218689,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "42fde7bb4c54234df5b1c94907854c63612275cb0b435e2cbb9c594c63cfe43f",
+              "distance": 0.3318890333175659,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "017359f982bcb497bba74b8af635808678875806d02354d20df1c2e9a06c425e",
+              "distance": 0.334494948387146,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            }
+          ]
+        },
+        {
+          "query_id": "cmp_015",
+          "question": "A Pod is running but receives no Service traffic. How can I check readiness and whether the Service selector matches the Pods?",
+          "category": "cross_document",
+          "answerable": true,
+          "available_relevant_chunks": 1,
+          "total_labelled_relevant_chunks": 5,
+          "precision_at_k": 0.2,
+          "recall_at_k": 0.2,
+          "reciprocal_rank": 1.0,
+          "hit": 1,
+          "relevant_source_count": 1,
+          "latency_seconds": 0.05035733499971684,
+          "retrieved_chunks": [
+            {
+              "chunk_id": "1f571159d5c4ae8245e063bf6eff5974b2b90dd228cd4b89ce0cd2708f0e8335",
+              "distance": 0.26606833934783936,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "6546714698d14d25f41ec994e07e7c3463fe460197b2fe5e33db0205d99e363d",
+              "distance": 0.2721858024597168,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "2b8f4ddf944866b83e8e2058717280b70a8a4998cd45dda9858f26b4e3af008d",
+              "distance": 0.2860701084136963,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "ce0bb61f07fdf6f0f293c4bc2d8d5d9038eae81220c9d12a17550da3f085d3fb",
+              "distance": 0.3125295639038086,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "0b299af5a1c631d017a5addf66f11cf625b63b718d0503a7849ff1aa53b64e03",
+              "distance": 0.31666553020477295,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            }
+          ]
+        },
+        {
+          "query_id": "cmp_016",
+          "question": "A container is in CrashLoopBackOff. How can I inspect recent Pod events and recover logs from its previous execution?",
+          "category": "cross_document",
+          "answerable": true,
+          "available_relevant_chunks": 1,
+          "total_labelled_relevant_chunks": 4,
+          "precision_at_k": 0.2,
+          "recall_at_k": 0.25,
+          "reciprocal_rank": 1.0,
+          "hit": 1,
+          "relevant_source_count": 1,
+          "latency_seconds": 0.0504941469989717,
+          "retrieved_chunks": [
+            {
+              "chunk_id": "a521469ddc9a4113492fcc104886e51bbbd31bd5de90c5890b7380c79904e98e",
+              "distance": 0.1706329584121704,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "617709474dd44f8d4667cf9026ae69c292d5c294608d0630eeaaeb0295047137",
+              "distance": 0.21206527948379517,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "6894ce31f69bb85a00247b7c4664a293c6b5154485fd49dc44b1503cd978250e",
+              "distance": 0.22095036506652832,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "64474da586a54fe45087d2c6f11bf61260a510121854927c416f57cf75170618",
+              "distance": 0.27681422233581543,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "599b3b6c879ea16201ff27520460f33d1991b03b9890556a7474b6884162ceac",
+              "distance": 0.2779414653778076,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            }
+          ]
+        },
+        {
+          "query_id": "cmp_017",
+          "question": "How do I configure an AWS Lambda function URL with IAM authentication?",
+          "category": "out_of_scope",
+          "answerable": false,
+          "available_relevant_chunks": 0,
+          "total_labelled_relevant_chunks": 0,
+          "precision_at_k": 0.0,
+          "recall_at_k": 0.0,
+          "reciprocal_rank": 0.0,
+          "hit": 0,
+          "relevant_source_count": 0,
+          "latency_seconds": 0.054361175003577955,
+          "retrieved_chunks": [
+            {
+              "chunk_id": "f22506be2fabda541449a18983df39152102f42fa9165a28566067869814af3f",
+              "distance": 0.5177179574966431,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            },
+            {
+              "chunk_id": "5ac688d9ed7278741406703daf227ba570eabd356500e6cef5595deddfa9e4fc",
+              "distance": 0.5230515003204346,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            },
+            {
+              "chunk_id": "9a663eddc538135b3813eeebe2e901c18cff176d03ac0cf02f6a87cdeb0a0cbd",
+              "distance": 0.5258366465568542,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "dbef5382cd92c00cc0102e95f16920a58bc0bca9e9a39a39513a730a628ac3fc",
+              "distance": 0.530536413192749,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            },
+            {
+              "chunk_id": "9b8e9a3e14d9f11102ab39e35a1db705386999cbf421a151f4e45c1706bfa4b8",
+              "distance": 0.5310076475143433,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            }
+          ]
+        },
+        {
+          "query_id": "cmp_018",
+          "question": "How do I import an existing Azure virtual network into Terraform state?",
+          "category": "out_of_scope",
+          "answerable": false,
+          "available_relevant_chunks": 0,
+          "total_labelled_relevant_chunks": 0,
+          "precision_at_k": 0.0,
+          "recall_at_k": 0.0,
+          "reciprocal_rank": 0.0,
+          "hit": 0,
+          "relevant_source_count": 0,
+          "latency_seconds": 0.0580548949947115,
+          "retrieved_chunks": [
+            {
+              "chunk_id": "16cd0966ee7695a0c32baefa2fe4ae5dd770f803c85cc325ee0010d2a0435e79",
+              "distance": 0.4751783609390259,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            },
+            {
+              "chunk_id": "f22506be2fabda541449a18983df39152102f42fa9165a28566067869814af3f",
+              "distance": 0.4829772710800171,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            },
+            {
+              "chunk_id": "b20b6210349adbf8d725be1414e48acc5c25fc376f84a8e1d112bd1a9bab20b5",
+              "distance": 0.48591774702072144,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            },
+            {
+              "chunk_id": "dc4f7c1aaec5b70a9e5bc6d34e1a950557417ccaae4096c0bd6ccd8d94c28e39",
+              "distance": 0.4871506690979004,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            },
+            {
+              "chunk_id": "84b77b43d9e4e42adb9a7d772b3ed760a99d18f9f2a68744b1f31174696b6a28",
+              "distance": 0.48998916149139404,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            }
+          ]
+        },
+        {
+          "query_id": "cmp_019",
+          "question": "How do I configure an OpenTelemetry Collector tail sampling processor?",
+          "category": "out_of_scope",
+          "answerable": false,
+          "available_relevant_chunks": 0,
+          "total_labelled_relevant_chunks": 0,
+          "precision_at_k": 0.0,
+          "recall_at_k": 0.0,
+          "reciprocal_rank": 0.0,
+          "hit": 0,
+          "relevant_source_count": 0,
+          "latency_seconds": 0.04471371699764859,
+          "retrieved_chunks": [
+            {
+              "chunk_id": "4d79a40826509c25360b5cacecee1feaa9ff79911dfb18dd29a8aa372e0bafe9",
+              "distance": 0.46617233753204346,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "4efdfeeb5761d814e43b7c378bff5e0ebf241c2759af1ccf753859ea06fbcb55",
+              "distance": 0.47263282537460327,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "f22506be2fabda541449a18983df39152102f42fa9165a28566067869814af3f",
+              "distance": 0.4766460061073303,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            },
+            {
+              "chunk_id": "87a64cb8b602fe5b6283e7262334eabda0ebb8e9af2a1473fd2ffa45b1f99db0",
+              "distance": 0.4805504083633423,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "1f571159d5c4ae8245e063bf6eff5974b2b90dd228cd4b89ce0cd2708f0e8335",
+              "distance": 0.4887940287590027,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            }
+          ]
+        },
+        {
+          "query_id": "cmp_020",
+          "question": "How do I create a Docker multi-stage build that copies artifacts between stages?",
+          "category": "out_of_scope",
+          "answerable": false,
+          "available_relevant_chunks": 0,
+          "total_labelled_relevant_chunks": 0,
+          "precision_at_k": 0.0,
+          "recall_at_k": 0.0,
+          "reciprocal_rank": 0.0,
+          "hit": 0,
+          "relevant_source_count": 0,
+          "latency_seconds": 0.04490761400666088,
+          "retrieved_chunks": [
+            {
+              "chunk_id": "dc4f7c1aaec5b70a9e5bc6d34e1a950557417ccaae4096c0bd6ccd8d94c28e39",
+              "distance": 0.4104800224304199,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            },
+            {
+              "chunk_id": "9a663eddc538135b3813eeebe2e901c18cff176d03ac0cf02f6a87cdeb0a0cbd",
+              "distance": 0.4320833086967468,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "b20b6210349adbf8d725be1414e48acc5c25fc376f84a8e1d112bd1a9bab20b5",
+              "distance": 0.4321388602256775,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            },
+            {
+              "chunk_id": "eb4c9ccaede32aedabc315cb377b39dd321880091ecd4b0be6675626e9bdab6d",
+              "distance": 0.4354400634765625,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            },
+            {
+              "chunk_id": "84b77b43d9e4e42adb9a7d772b3ed760a99d18f9f2a68744b1f31174696b6a28",
+              "distance": 0.4464638829231262,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            }
+          ]
+        }
+      ]
+    },
+    "CNTIA-IDX-003": {
+      "index_id": "CNTIA-IDX-003",
+      "chunk_count": 346,
+      "summary": {
+        "question_count": 16,
+        "precision_at_k": 0.4875,
+        "recall_at_k": 0.6372023809523809,
+        "mrr": 0.91875,
+        "hit_rate_at_k": 1,
+        "mean_relevant_source_count": 1.25,
+        "mean_latency_seconds": 0.05152306937179674
+      },
+      "category_summary": {
+        "existing": {
+          "question_count": 4,
+          "precision_at_k": 0.45,
+          "recall_at_k": 0.5041666666666667,
+          "mrr": 1.0,
+          "hit_rate_at_k": 1,
+          "mean_relevant_source_count": 1,
+          "mean_latency_seconds": 0.04765076299736393
+        },
+        "expanded": {
+          "question_count": 8,
+          "precision_at_k": 0.4,
+          "recall_at_k": 0.7723214285714286,
+          "mrr": 0.8375,
+          "hit_rate_at_k": 1,
+          "mean_relevant_source_count": 1,
+          "mean_latency_seconds": 0.051976468370412476
+        },
+        "cross_document": {
+          "question_count": 4,
+          "precision_at_k": 0.7,
+          "recall_at_k": 0.5,
+          "mrr": 1.0,
+          "hit_rate_at_k": 1,
+          "mean_relevant_source_count": 2,
+          "mean_latency_seconds": 0.05448857774899807
+        }
+      },
+      "query_results": [
+        {
+          "query_id": "cmp_001",
+          "question": "How can I list Deployment revisions and inspect the configuration of revision 2?",
+          "category": "existing",
+          "answerable": true,
+          "available_relevant_chunks": 3,
+          "total_labelled_relevant_chunks": 3,
+          "precision_at_k": 0.2,
+          "recall_at_k": 0.3333333333333333,
+          "reciprocal_rank": 1.0,
+          "hit": 1,
+          "relevant_source_count": 1,
+          "latency_seconds": 0.052859349991194904,
+          "retrieved_chunks": [
+            {
+              "chunk_id": "1a633ed1bbd12c0b2b7054947b468ed39c36a41fefd4ac126e3244d1d0418fea",
+              "distance": 0.2842441201210022,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            },
+            {
+              "chunk_id": "f7ebee179b3e5e5c719860be1d6ccaa696c52bca1ba001e0932bceab9c98e157",
+              "distance": 0.2843170762062073,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            },
+            {
+              "chunk_id": "4bcbdd9dcd18dd692440287589ba2ebef038f839931dd921b4dbe2b54eea4984",
+              "distance": 0.3046654462814331,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            },
+            {
+              "chunk_id": "8d0aa07f193f71e97a40b50fb1b005a85c4f173f2bc4fd2da6aa5a57a94851fa",
+              "distance": 0.3295971155166626,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            },
+            {
+              "chunk_id": "e1fc3946b777f4ec9a8336f795baf841ebfb67103eb5e997a156dfafb01befbb",
+              "distance": 0.3300970792770386,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            }
+          ]
+        },
+        {
+          "query_id": "cmp_002",
+          "question": "How can I batch several Deployment changes without starting a rollout for each change?",
+          "category": "existing",
+          "answerable": true,
+          "available_relevant_chunks": 6,
+          "total_labelled_relevant_chunks": 6,
+          "precision_at_k": 0.4,
+          "recall_at_k": 0.3333333333333333,
+          "reciprocal_rank": 1.0,
+          "hit": 1,
+          "relevant_source_count": 1,
+          "latency_seconds": 0.042821344002732076,
+          "retrieved_chunks": [
+            {
+              "chunk_id": "ce1db469c157f5f9fb028c0bc726ec9838b482a2bc4141742d11249e6ab73c36",
+              "distance": 0.27602481842041016,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            },
+            {
+              "chunk_id": "4e0d7a6d6ee0c2a1c16dd925e6764f9a480819c50af98886906e7ac0b0ecf620",
+              "distance": 0.29699277877807617,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            },
+            {
+              "chunk_id": "84b77b43d9e4e42adb9a7d772b3ed760a99d18f9f2a68744b1f31174696b6a28",
+              "distance": 0.30553603172302246,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            },
+            {
+              "chunk_id": "1a633ed1bbd12c0b2b7054947b468ed39c36a41fefd4ac126e3244d1d0418fea",
+              "distance": 0.3130764961242676,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            },
+            {
+              "chunk_id": "eb4c9ccaede32aedabc315cb377b39dd321880091ecd4b0be6675626e9bdab6d",
+              "distance": 0.31453937292099,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            }
+          ]
+        },
+        {
+          "query_id": "cmp_003",
+          "question": "Can the same Pod UID move to another node after its original node fails?",
+          "category": "existing",
+          "answerable": true,
+          "available_relevant_chunks": 4,
+          "total_labelled_relevant_chunks": 4,
+          "precision_at_k": 0.6,
+          "recall_at_k": 0.75,
+          "reciprocal_rank": 1.0,
+          "hit": 1,
+          "relevant_source_count": 1,
+          "latency_seconds": 0.04799417799222283,
+          "retrieved_chunks": [
+            {
+              "chunk_id": "d63ffa6fc1eb7debdc076c24a6cca15d878e95705c00e01f6f3bb71775385a0b",
+              "distance": 0.28381842374801636,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "ff3b859e57d8c6f24fb5c42a9830b442aa935e32000e27c94c3c4627d5d05025",
+              "distance": 0.29113876819610596,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "599b3b6c879ea16201ff27520460f33d1991b03b9890556a7474b6884162ceac",
+              "distance": 0.2958143353462219,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "43b0bf03c0d8eae48910fd42f80dea6391caae6c3224dbd587494e0a5527ff9f",
+              "distance": 0.3199502229690552,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "c886af3f6d0f657b63a5838770120cae272d1554dea001c1b3bb4c4d92f05adb",
+              "distance": 0.3338497281074524,
+              "source_id": "kubernetes_resource_management",
+              "source_url": "https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/"
+            }
+          ]
+        },
+        {
+          "query_id": "cmp_004",
+          "question": "What does ProgressDeadlineExceeded mean for a Deployment and how is its deadline configured?",
+          "category": "existing",
+          "answerable": true,
+          "available_relevant_chunks": 5,
+          "total_labelled_relevant_chunks": 5,
+          "precision_at_k": 0.6,
+          "recall_at_k": 0.6,
+          "reciprocal_rank": 1.0,
+          "hit": 1,
+          "relevant_source_count": 1,
+          "latency_seconds": 0.0469281800033059,
+          "retrieved_chunks": [
+            {
+              "chunk_id": "ef27891fb07c6f40316f62ab070ac3fabd091557bb16bfe5d785fb1a86ffe591",
+              "distance": 0.1532025933265686,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            },
+            {
+              "chunk_id": "551cd0c4fe8577ff8490fa49f50950275cb3d7f67cfe6914a59c333f4e7be3be",
+              "distance": 0.2570289969444275,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            },
+            {
+              "chunk_id": "8bc8df682eac6e933961e1b0ec8bea9e0ef2dfb695b7a6e66d03a11d5c716eb1",
+              "distance": 0.25975918769836426,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            },
+            {
+              "chunk_id": "202db700ade1ff20b13f091d6760c702d753cad47b87ff482cd926992f0f862c",
+              "distance": 0.27292561531066895,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            },
+            {
+              "chunk_id": "11388363057715b70d3b7a75279a9531f9125f99e2583d918278683cf36a202b",
+              "distance": 0.2738443613052368,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            }
+          ]
+        },
+        {
+          "query_id": "cmp_005",
+          "question": "My application container restarted; which kubectl option retrieves its earlier instance output?",
+          "category": "expanded",
+          "answerable": true,
+          "available_relevant_chunks": 1,
+          "total_labelled_relevant_chunks": 1,
+          "precision_at_k": 0.2,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 0.2,
+          "hit": 1,
+          "relevant_source_count": 1,
+          "latency_seconds": 0.05504857099731453,
+          "retrieved_chunks": [
+            {
+              "chunk_id": "420d28bf95d568fc2000acb233dd5457c8b3a36915ccb3675dc238a123b8ff8b",
+              "distance": 0.2487162947654724,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "42fde7bb4c54234df5b1c94907854c63612275cb0b435e2cbb9c594c63cfe43f",
+              "distance": 0.2504040002822876,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "b189060835155d7766238fe68c9491e6b201a0f7fedaa6e462f6455cb62f6ac4",
+              "distance": 0.25263792276382446,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "1def0cb7aa0928faf4284a7a9f2498205e5d250a297329e5df1b17f76da70d53",
+              "distance": 0.255051851272583,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "6064e7357898d79006eb67988f495b45d8c68e89cb9c646a2b789de973e045c0",
+              "distance": 0.25665825605392456,
+              "source_id": "kubernetes_logging_architecture",
+              "source_url": "https://kubernetes.io/docs/concepts/cluster-administration/logging/"
+            }
+          ]
+        },
+        {
+          "query_id": "cmp_006",
+          "question": "Why should application logs be stored independently of Pods and nodes?",
+          "category": "expanded",
+          "answerable": true,
+          "available_relevant_chunks": 4,
+          "total_labelled_relevant_chunks": 4,
+          "precision_at_k": 0.6,
+          "recall_at_k": 0.75,
+          "reciprocal_rank": 1.0,
+          "hit": 1,
+          "relevant_source_count": 1,
+          "latency_seconds": 0.057915345998480916,
+          "retrieved_chunks": [
+            {
+              "chunk_id": "8c88658a6af499c099bfcec61def34f8d965e04f38df3c3eb62b24b193f29efa",
+              "distance": 0.24963289499282837,
+              "source_id": "kubernetes_logging_architecture",
+              "source_url": "https://kubernetes.io/docs/concepts/cluster-administration/logging/"
+            },
+            {
+              "chunk_id": "4948271010fb2c8ba5d0af5c72f036f7c4898e0b12c62301b62971413d112887",
+              "distance": 0.25155794620513916,
+              "source_id": "kubernetes_logging_architecture",
+              "source_url": "https://kubernetes.io/docs/concepts/cluster-administration/logging/"
+            },
+            {
+              "chunk_id": "3c89018184fe59e8f70cbeec65612a6fffaf8f8621c99260d6fa78d7ebdaad9f",
+              "distance": 0.2734515070915222,
+              "source_id": "kubernetes_logging_architecture",
+              "source_url": "https://kubernetes.io/docs/concepts/cluster-administration/logging/"
+            },
+            {
+              "chunk_id": "17eb2903ee977d5316e3482219e1a82aa35f485539006575a4a8f57c34945bd4",
+              "distance": 0.27688097953796387,
+              "source_id": "kubernetes_logging_architecture",
+              "source_url": "https://kubernetes.io/docs/concepts/cluster-administration/logging/"
+            },
+            {
+              "chunk_id": "14dbf5c07cf901a80209b92ca18cc7a4b680b23edc20a271bd9ef14fd97b9a10",
+              "distance": 0.28209376335144043,
+              "source_id": "kubernetes_logging_architecture",
+              "source_url": "https://kubernetes.io/docs/concepts/cluster-administration/logging/"
+            }
+          ]
+        },
+        {
+          "query_id": "cmp_007",
+          "question": "Why does a Pod show insufficient cpu in FailedScheduling events even when nodes appear idle?",
+          "category": "expanded",
+          "answerable": true,
+          "available_relevant_chunks": 7,
+          "total_labelled_relevant_chunks": 7,
+          "precision_at_k": 0.6,
+          "recall_at_k": 0.42857142857142855,
+          "reciprocal_rank": 1.0,
+          "hit": 1,
+          "relevant_source_count": 1,
+          "latency_seconds": 0.04894907199195586,
+          "retrieved_chunks": [
+            {
+              "chunk_id": "c886af3f6d0f657b63a5838770120cae272d1554dea001c1b3bb4c4d92f05adb",
+              "distance": 0.16085821390151978,
+              "source_id": "kubernetes_resource_management",
+              "source_url": "https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/"
+            },
+            {
+              "chunk_id": "6ad0f2980c1df7c93bb26bb6a259f5977f2f421c2981a48b079cf9dcd14ff58c",
+              "distance": 0.1639096736907959,
+              "source_id": "kubernetes_resource_management",
+              "source_url": "https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/"
+            },
+            {
+              "chunk_id": "b55d8362d5c29c91e1a72bc18d90ba0640ea9cf87b8c53c212643f7241f9a969",
+              "distance": 0.22777098417282104,
+              "source_id": "kubernetes_resource_management",
+              "source_url": "https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/"
+            },
+            {
+              "chunk_id": "b500ac6819e77c4e98871f3ed46a7d95a2608781e65ad90188fb43d359d23871",
+              "distance": 0.22831952571868896,
+              "source_id": "kubernetes_resource_management",
+              "source_url": "https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/"
+            },
+            {
+              "chunk_id": "b6729dd4086f7de1697c1711f24870c91669ae02bc4b96916d2743f6e4efec4d",
+              "distance": 0.23106259107589722,
+              "source_id": "kubernetes_debug_pods",
+              "source_url": "https://kubernetes.io/docs/tasks/debug/debug-application/debug-pods/"
+            }
+          ]
+        },
+        {
+          "query_id": "cmp_008",
+          "question": "How do I inspect the status and exit code of an init container that never completes?",
+          "category": "expanded",
+          "answerable": true,
+          "available_relevant_chunks": 4,
+          "total_labelled_relevant_chunks": 4,
+          "precision_at_k": 0.4,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit": 1,
+          "relevant_source_count": 1,
+          "latency_seconds": 0.052180628990754485,
+          "retrieved_chunks": [
+            {
+              "chunk_id": "6f3bc048f2a8ed9b66f936e112eb5321e97a81dcd1cba0d8d318a43723e0f302",
+              "distance": 0.23752707242965698,
+              "source_id": "kubernetes_debug_init_containers",
+              "source_url": "https://kubernetes.io/docs/tasks/debug/debug-application/debug-init-containers/"
+            },
+            {
+              "chunk_id": "eb3eb621bc321b932b3a77278b604c5617fece8c2d7945118d86202a9b55b5dd",
+              "distance": 0.2714783549308777,
+              "source_id": "kubernetes_debug_init_containers",
+              "source_url": "https://kubernetes.io/docs/tasks/debug/debug-application/debug-init-containers/"
+            },
+            {
+              "chunk_id": "2e7be6614e8c05ddbbdecd5c0276439984d5ca04b14eb6a7d4cc03de49a16b32",
+              "distance": 0.30686748027801514,
+              "source_id": "kubernetes_termination_messages",
+              "source_url": "https://kubernetes.io/docs/tasks/debug/debug-application/determine-reason-pod-failure/"
+            },
+            {
+              "chunk_id": "22f57b789a8cc40762aa26a930e3b73d925642c01e797bb109afee04954661b1",
+              "distance": 0.31146740913391113,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            },
+            {
+              "chunk_id": "20ef9d6289f09710a1e3baac0097c9229fe0b41a3501676e066329acea4d9386",
+              "distance": 0.3123158812522888,
+              "source_id": "kubernetes_debug_init_containers",
+              "source_url": "https://kubernetes.io/docs/tasks/debug/debug-application/debug-init-containers/"
+            }
+          ]
+        },
+        {
+          "query_id": "cmp_009",
+          "question": "How do soft eviction thresholds differ from hard thresholds in their grace periods?",
+          "category": "expanded",
+          "answerable": true,
+          "available_relevant_chunks": 4,
+          "total_labelled_relevant_chunks": 4,
+          "precision_at_k": 0.4,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit": 1,
+          "relevant_source_count": 1,
+          "latency_seconds": 0.0578166179911932,
+          "retrieved_chunks": [
+            {
+              "chunk_id": "49fd05a07e9158477921bd4579554cb0373bee06760c0317f0ad197c1865f764",
+              "distance": 0.1823793649673462,
+              "source_id": "kubernetes_node_pressure_eviction",
+              "source_url": "https://kubernetes.io/docs/concepts/scheduling-eviction/node-pressure-eviction/"
+            },
+            {
+              "chunk_id": "c7c3ad3fd0e5fd81f73e9472863b7acd74eb4df2be4d9d9d1141babc2af736ad",
+              "distance": 0.2135680913925171,
+              "source_id": "kubernetes_node_pressure_eviction",
+              "source_url": "https://kubernetes.io/docs/concepts/scheduling-eviction/node-pressure-eviction/"
+            },
+            {
+              "chunk_id": "1e19f6eaf1042039462b30057cb74ccedb5d36cbff81d4967279b2994f62a876",
+              "distance": 0.2270541787147522,
+              "source_id": "kubernetes_node_pressure_eviction",
+              "source_url": "https://kubernetes.io/docs/concepts/scheduling-eviction/node-pressure-eviction/"
+            },
+            {
+              "chunk_id": "cd7f28610cbf1d26caa6dd873e1af1ebb3cd63946ad0e21a10357ce3baaf8984",
+              "distance": 0.23125439882278442,
+              "source_id": "kubernetes_node_pressure_eviction",
+              "source_url": "https://kubernetes.io/docs/concepts/scheduling-eviction/node-pressure-eviction/"
+            },
+            {
+              "chunk_id": "aa93651f31da0af06e287ede8e94f37561650fdf9c0e1234dfb597b04c3f232f",
+              "distance": 0.2525164484977722,
+              "source_id": "kubernetes_node_pressure_eviction",
+              "source_url": "https://kubernetes.io/docs/concepts/scheduling-eviction/node-pressure-eviction/"
+            }
+          ]
+        },
+        {
+          "query_id": "cmp_010",
+          "question": "How does kubelet choose which Pods to evict when reclaiming resources is insufficient?",
+          "category": "expanded",
+          "answerable": true,
+          "available_relevant_chunks": 3,
+          "total_labelled_relevant_chunks": 3,
+          "precision_at_k": 0.6,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit": 1,
+          "relevant_source_count": 1,
+          "latency_seconds": 0.04801115399459377,
+          "retrieved_chunks": [
+            {
+              "chunk_id": "b2a978d18429656932b478241de6dc95783bb27e18c73218d654feb9d4979503",
+              "distance": 0.13909441232681274,
+              "source_id": "kubernetes_node_pressure_eviction",
+              "source_url": "https://kubernetes.io/docs/concepts/scheduling-eviction/node-pressure-eviction/"
+            },
+            {
+              "chunk_id": "f3e7cf2d5396a48ee524d4de5daaa2f3d17ab3460eedced845eeceec1a79cf0e",
+              "distance": 0.16409671306610107,
+              "source_id": "kubernetes_node_pressure_eviction",
+              "source_url": "https://kubernetes.io/docs/concepts/scheduling-eviction/node-pressure-eviction/"
+            },
+            {
+              "chunk_id": "732b696a93c15ed0cf35efcbdfeab4dd75fc4c20c690feaa3127d1c457c82261",
+              "distance": 0.1695062518119812,
+              "source_id": "kubernetes_node_pressure_eviction",
+              "source_url": "https://kubernetes.io/docs/concepts/scheduling-eviction/node-pressure-eviction/"
+            },
+            {
+              "chunk_id": "fe2394106179a9d30dd3c3e47d0636d652e3326af8a45144ba287fa39a768e84",
+              "distance": 0.19036006927490234,
+              "source_id": "kubernetes_node_pressure_eviction",
+              "source_url": "https://kubernetes.io/docs/concepts/scheduling-eviction/node-pressure-eviction/"
+            },
+            {
+              "chunk_id": "031ae85cac7fef3b2c71a5f0b9a7ae8568c4e409f85d7baa5b63e89ec0bd2433",
+              "distance": 0.1903666853904724,
+              "source_id": "kubernetes_node_pressure_eviction",
+              "source_url": "https://kubernetes.io/docs/concepts/scheduling-eviction/node-pressure-eviction/"
+            }
+          ]
+        },
+        {
+          "query_id": "cmp_011",
+          "question": "Can Kubernetes use the last log output as a termination message when the termination file is empty and the container fails?",
+          "category": "expanded",
+          "answerable": true,
+          "available_relevant_chunks": 1,
+          "total_labelled_relevant_chunks": 1,
+          "precision_at_k": 0.2,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 0.5,
+          "hit": 1,
+          "relevant_source_count": 1,
+          "latency_seconds": 0.04992863000370562,
+          "retrieved_chunks": [
+            {
+              "chunk_id": "1c5612a5eead1b9e2626b405d51789bee132602452640a83d2c82f6196570745",
+              "distance": 0.1579735279083252,
+              "source_id": "kubernetes_termination_messages",
+              "source_url": "https://kubernetes.io/docs/tasks/debug/debug-application/determine-reason-pod-failure/"
+            },
+            {
+              "chunk_id": "8609cad8d4cc52be9417640f542238029e9fdc7cc0ac8eceaf832a66acb62093",
+              "distance": 0.1701616644859314,
+              "source_id": "kubernetes_termination_messages",
+              "source_url": "https://kubernetes.io/docs/tasks/debug/debug-application/determine-reason-pod-failure/"
+            },
+            {
+              "chunk_id": "3701938229b977980b38fdc51601eab709f63877f702e259b37772aef4346a5d",
+              "distance": 0.20777356624603271,
+              "source_id": "kubernetes_termination_messages",
+              "source_url": "https://kubernetes.io/docs/tasks/debug/debug-application/determine-reason-pod-failure/"
+            },
+            {
+              "chunk_id": "2e7be6614e8c05ddbbdecd5c0276439984d5ca04b14eb6a7d4cc03de49a16b32",
+              "distance": 0.212804913520813,
+              "source_id": "kubernetes_termination_messages",
+              "source_url": "https://kubernetes.io/docs/tasks/debug/debug-application/determine-reason-pod-failure/"
+            },
+            {
+              "chunk_id": "2ef51ce8baf091aaa5b03db656be09bd41b8ec967ac0ffa65446ac87168ebec2",
+              "distance": 0.21947640180587769,
+              "source_id": "kubernetes_logging_architecture",
+              "source_url": "https://kubernetes.io/docs/concepts/cluster-administration/logging/"
+            }
+          ]
+        },
+        {
+          "query_id": "cmp_012",
+          "question": "Why can a TCP health probe not use a Service name as its host?",
+          "category": "expanded",
+          "answerable": true,
+          "available_relevant_chunks": 1,
+          "total_labelled_relevant_chunks": 1,
+          "precision_at_k": 0.2,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit": 1,
+          "relevant_source_count": 1,
+          "latency_seconds": 0.04596172699530143,
+          "retrieved_chunks": [
+            {
+              "chunk_id": "dbfc2be74a7af2351fac5a7a9f9686bcd187d0b55278e1a3fc67d1c8ac2475c9",
+              "distance": 0.23054355382919312,
+              "source_id": "kubernetes_container_probes",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/probes/"
+            },
+            {
+              "chunk_id": "394fc08f2fd60fbb3713a3ab0db88e91308300bd3d8e1755047c30dc9d137341",
+              "distance": 0.3475935459136963,
+              "source_id": "kubernetes_container_probes",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/probes/"
+            },
+            {
+              "chunk_id": "245210cb3dfa7a912ac9f9d496a60e16cd7e89478f8e2a6df1f7a74f5f9a68f1",
+              "distance": 0.3656616806983948,
+              "source_id": "kubernetes_container_probes",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/probes/"
+            },
+            {
+              "chunk_id": "6ea0be9637969d7c7b04d784766c0e9235ed047711812c4fa78609b1ea5fe517",
+              "distance": 0.3824043869972229,
+              "source_id": "kubernetes_container_probes",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/probes/"
+            },
+            {
+              "chunk_id": "79d2b7d167e8ac148080b3808f33b1e573cd7988e1995b08a1012b707268fa57",
+              "distance": 0.38898950815200806,
+              "source_id": "kubernetes_container_probes",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/probes/"
+            }
+          ]
+        },
+        {
+          "query_id": "cmp_013",
+          "question": "A new Deployment stalls because its application takes a long time to initialize. How can startup and readiness probes help explain and prevent this?",
+          "category": "cross_document",
+          "answerable": true,
+          "available_relevant_chunks": 10,
+          "total_labelled_relevant_chunks": 10,
+          "precision_at_k": 1.0,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit": 1,
+          "relevant_source_count": 2,
+          "latency_seconds": 0.052005040997755714,
+          "retrieved_chunks": [
+            {
+              "chunk_id": "60d4fda2f53b049a57de33ed55a2a2def19243a8b5c2362843498d49027413c5",
+              "distance": 0.2037419080734253,
+              "source_id": "kubernetes_container_probes",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/probes/"
+            },
+            {
+              "chunk_id": "87a64cb8b602fe5b6283e7262334eabda0ebb8e9af2a1473fd2ffa45b1f99db0",
+              "distance": 0.23515307903289795,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "4022cbdc4936a54aad023fc7728a3048bda46e5750f647518b713f9f20ba8f54",
+              "distance": 0.23515307903289795,
+              "source_id": "kubernetes_container_probes",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/probes/"
+            },
+            {
+              "chunk_id": "270313f82b82080101496f71a9a70d6bbd1273b09ce5e015ceadae414f614217",
+              "distance": 0.24507558345794678,
+              "source_id": "kubernetes_container_probes",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/probes/"
+            },
+            {
+              "chunk_id": "0acbf1be925608658b99c339e00a7d182e903d7c6d66b4ba9707e133ab0ef354",
+              "distance": 0.24821072816848755,
+              "source_id": "kubernetes_container_probes",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/probes/"
+            }
+          ]
+        },
+        {
+          "query_id": "cmp_014",
+          "question": "A container repeatedly exits with OOMKilled. How can I inspect the reason and distinguish a memory limit kill from node-wide eviction?",
+          "category": "cross_document",
+          "answerable": true,
+          "available_relevant_chunks": 10,
+          "total_labelled_relevant_chunks": 10,
+          "precision_at_k": 0.8,
+          "recall_at_k": 0.4,
+          "reciprocal_rank": 1.0,
+          "hit": 1,
+          "relevant_source_count": 2,
+          "latency_seconds": 0.06301520300621632,
+          "retrieved_chunks": [
+            {
+              "chunk_id": "e59d5d527d1d5d343b63c9461fb818422ad69cf1a4c330268aeea78c69a8eb78",
+              "distance": 0.1761159896850586,
+              "source_id": "kubernetes_node_pressure_eviction",
+              "source_url": "https://kubernetes.io/docs/concepts/scheduling-eviction/node-pressure-eviction/"
+            },
+            {
+              "chunk_id": "88367b5541edc91a8ab25855d4b0bd0f30b3516a7d4693474cc306db2d5863ce",
+              "distance": 0.20881515741348267,
+              "source_id": "kubernetes_resource_management",
+              "source_url": "https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/"
+            },
+            {
+              "chunk_id": "e5f8563176fbc3dde35ef70296ea689317178e6ab3412d78833bea51704c71f2",
+              "distance": 0.211342453956604,
+              "source_id": "kubernetes_resource_management",
+              "source_url": "https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/"
+            },
+            {
+              "chunk_id": "e248c2d1300bf5a614fe77644f6c3f64b8bb8f30a1f534e7b2bc9eedd2086f39",
+              "distance": 0.24401259422302246,
+              "source_id": "kubernetes_node_pressure_eviction",
+              "source_url": "https://kubernetes.io/docs/concepts/scheduling-eviction/node-pressure-eviction/"
+            },
+            {
+              "chunk_id": "b3d46466e20185c58c5d3f8bd1b3f3eee454050638a868ecba2bdd12721ec556",
+              "distance": 0.24458658695220947,
+              "source_id": "kubernetes_resource_management",
+              "source_url": "https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/"
+            }
+          ]
+        },
+        {
+          "query_id": "cmp_015",
+          "question": "A Pod is running but receives no Service traffic. How can I check readiness and whether the Service selector matches the Pods?",
+          "category": "cross_document",
+          "answerable": true,
+          "available_relevant_chunks": 5,
+          "total_labelled_relevant_chunks": 5,
+          "precision_at_k": 0.6,
+          "recall_at_k": 0.6,
+          "reciprocal_rank": 1.0,
+          "hit": 1,
+          "relevant_source_count": 2,
+          "latency_seconds": 0.0523234029969899,
+          "retrieved_chunks": [
+            {
+              "chunk_id": "270313f82b82080101496f71a9a70d6bbd1273b09ce5e015ceadae414f614217",
+              "distance": 0.24453943967819214,
+              "source_id": "kubernetes_container_probes",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/probes/"
+            },
+            {
+              "chunk_id": "1f571159d5c4ae8245e063bf6eff5974b2b90dd228cd4b89ce0cd2708f0e8335",
+              "distance": 0.26606833934783936,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "d2e7cdcf9ecab0d77e65ad58a527a27a88494a7bfdc391fab3f5713beb5494a7",
+              "distance": 0.26946115493774414,
+              "source_id": "kubernetes_container_probes",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/probes/"
+            },
+            {
+              "chunk_id": "6546714698d14d25f41ec994e07e7c3463fe460197b2fe5e33db0205d99e363d",
+              "distance": 0.2721858024597168,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "2b8f4ddf944866b83e8e2058717280b70a8a4998cd45dda9858f26b4e3af008d",
+              "distance": 0.2860701084136963,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            }
+          ]
+        },
+        {
+          "query_id": "cmp_016",
+          "question": "A container is in CrashLoopBackOff. How can I inspect recent Pod events and recover logs from its previous execution?",
+          "category": "cross_document",
+          "answerable": true,
+          "available_relevant_chunks": 4,
+          "total_labelled_relevant_chunks": 4,
+          "precision_at_k": 0.4,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit": 1,
+          "relevant_source_count": 2,
+          "latency_seconds": 0.050610663995030336,
+          "retrieved_chunks": [
+            {
+              "chunk_id": "a521469ddc9a4113492fcc104886e51bbbd31bd5de90c5890b7380c79904e98e",
+              "distance": 0.1706329584121704,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "617709474dd44f8d4667cf9026ae69c292d5c294608d0630eeaaeb0295047137",
+              "distance": 0.21206527948379517,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "6894ce31f69bb85a00247b7c4664a293c6b5154485fd49dc44b1503cd978250e",
+              "distance": 0.22095036506652832,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "3701938229b977980b38fdc51601eab709f63877f702e259b37772aef4346a5d",
+              "distance": 0.2518894076347351,
+              "source_id": "kubernetes_termination_messages",
+              "source_url": "https://kubernetes.io/docs/tasks/debug/debug-application/determine-reason-pod-failure/"
+            },
+            {
+              "chunk_id": "131147cf2b7828062eac6c89ca78dc3f46301471b52213d33039be59394ff1d9",
+              "distance": 0.26494795083999634,
+              "source_id": "kubernetes_debug_pods",
+              "source_url": "https://kubernetes.io/docs/tasks/debug/debug-application/debug-pods/"
+            }
+          ]
+        },
+        {
+          "query_id": "cmp_017",
+          "question": "How do I configure an AWS Lambda function URL with IAM authentication?",
+          "category": "out_of_scope",
+          "answerable": false,
+          "available_relevant_chunks": 0,
+          "total_labelled_relevant_chunks": 0,
+          "precision_at_k": 0.0,
+          "recall_at_k": 0.0,
+          "reciprocal_rank": 0.0,
+          "hit": 0,
+          "relevant_source_count": 0,
+          "latency_seconds": 0.07123278500512242,
+          "retrieved_chunks": [
+            {
+              "chunk_id": "6ea0be9637969d7c7b04d784766c0e9235ed047711812c4fa78609b1ea5fe517",
+              "distance": 0.4700239300727844,
+              "source_id": "kubernetes_container_probes",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/probes/"
+            },
+            {
+              "chunk_id": "245210cb3dfa7a912ac9f9d496a60e16cd7e89478f8e2a6df1f7a74f5f9a68f1",
+              "distance": 0.4803425073623657,
+              "source_id": "kubernetes_container_probes",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/probes/"
+            },
+            {
+              "chunk_id": "3c6d262365357c2db01df553e108a0dd629cb3973de647f1f4813dd6df84eeba",
+              "distance": 0.4850577116012573,
+              "source_id": "kubernetes_resource_management",
+              "source_url": "https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/"
+            },
+            {
+              "chunk_id": "b6f01f5597fcd5a09c63e76733f828c5d69f0e14ccbbc675f530b0675f774fb3",
+              "distance": 0.4852186441421509,
+              "source_id": "kubernetes_debug_pods",
+              "source_url": "https://kubernetes.io/docs/tasks/debug/debug-application/debug-pods/"
+            },
+            {
+              "chunk_id": "0d2057af2960b8421a6ce15f3942d8728939fc47e6b0bd5c2ab289107f7aa8a5",
+              "distance": 0.4870786666870117,
+              "source_id": "kubernetes_container_probes",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/probes/"
+            }
+          ]
+        },
+        {
+          "query_id": "cmp_018",
+          "question": "How do I import an existing Azure virtual network into Terraform state?",
+          "category": "out_of_scope",
+          "answerable": false,
+          "available_relevant_chunks": 0,
+          "total_labelled_relevant_chunks": 0,
+          "precision_at_k": 0.0,
+          "recall_at_k": 0.0,
+          "reciprocal_rank": 0.0,
+          "hit": 0,
+          "relevant_source_count": 0,
+          "latency_seconds": 0.17673686299531255,
+          "retrieved_chunks": [
+            {
+              "chunk_id": "16cd0966ee7695a0c32baefa2fe4ae5dd770f803c85cc325ee0010d2a0435e79",
+              "distance": 0.4751783609390259,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            },
+            {
+              "chunk_id": "f22506be2fabda541449a18983df39152102f42fa9165a28566067869814af3f",
+              "distance": 0.4829772710800171,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            },
+            {
+              "chunk_id": "b20b6210349adbf8d725be1414e48acc5c25fc376f84a8e1d112bd1a9bab20b5",
+              "distance": 0.48591774702072144,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            },
+            {
+              "chunk_id": "dc4f7c1aaec5b70a9e5bc6d34e1a950557417ccaae4096c0bd6ccd8d94c28e39",
+              "distance": 0.4871506690979004,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            },
+            {
+              "chunk_id": "84b77b43d9e4e42adb9a7d772b3ed760a99d18f9f2a68744b1f31174696b6a28",
+              "distance": 0.48998916149139404,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            }
+          ]
+        },
+        {
+          "query_id": "cmp_019",
+          "question": "How do I configure an OpenTelemetry Collector tail sampling processor?",
+          "category": "out_of_scope",
+          "answerable": false,
+          "available_relevant_chunks": 0,
+          "total_labelled_relevant_chunks": 0,
+          "precision_at_k": 0.0,
+          "recall_at_k": 0.0,
+          "reciprocal_rank": 0.0,
+          "hit": 0,
+          "relevant_source_count": 0,
+          "latency_seconds": 1.2808498650119873,
+          "retrieved_chunks": [
+            {
+              "chunk_id": "707df11fedf2b9be6cffdd8ddbe9a39b57305331b3fb2a5e02deae3c8e0cd392",
+              "distance": 0.44166237115859985,
+              "source_id": "kubernetes_container_probes",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/probes/"
+            },
+            {
+              "chunk_id": "dbfc2be74a7af2351fac5a7a9f9686bcd187d0b55278e1a3fc67d1c8ac2475c9",
+              "distance": 0.4500877857208252,
+              "source_id": "kubernetes_container_probes",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/probes/"
+            },
+            {
+              "chunk_id": "1ff56a0a23511d10cb12b1fdb699e169baffd669b4cf8a627259a0974461a734",
+              "distance": 0.45096540451049805,
+              "source_id": "kubernetes_container_probes",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/probes/"
+            },
+            {
+              "chunk_id": "394fc08f2fd60fbb3713a3ab0db88e91308300bd3d8e1755047c30dc9d137341",
+              "distance": 0.45156025886535645,
+              "source_id": "kubernetes_container_probes",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/probes/"
+            },
+            {
+              "chunk_id": "6ea0be9637969d7c7b04d784766c0e9235ed047711812c4fa78609b1ea5fe517",
+              "distance": 0.46117377281188965,
+              "source_id": "kubernetes_container_probes",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/probes/"
+            }
+          ]
+        },
+        {
+          "query_id": "cmp_020",
+          "question": "How do I create a Docker multi-stage build that copies artifacts between stages?",
+          "category": "out_of_scope",
+          "answerable": false,
+          "available_relevant_chunks": 0,
+          "total_labelled_relevant_chunks": 0,
+          "precision_at_k": 0.0,
+          "recall_at_k": 0.0,
+          "reciprocal_rank": 0.0,
+          "hit": 0,
+          "relevant_source_count": 0,
+          "latency_seconds": 0.7670491939934436,
+          "retrieved_chunks": [
+            {
+              "chunk_id": "dc4f7c1aaec5b70a9e5bc6d34e1a950557417ccaae4096c0bd6ccd8d94c28e39",
+              "distance": 0.4104800224304199,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            },
+            {
+              "chunk_id": "9a663eddc538135b3813eeebe2e901c18cff176d03ac0cf02f6a87cdeb0a0cbd",
+              "distance": 0.4320833086967468,
+              "source_id": "kubernetes_pod_lifecycle",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+            },
+            {
+              "chunk_id": "b20b6210349adbf8d725be1414e48acc5c25fc376f84a8e1d112bd1a9bab20b5",
+              "distance": 0.4321388602256775,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            },
+            {
+              "chunk_id": "eb4c9ccaede32aedabc315cb377b39dd321880091ecd4b0be6675626e9bdab6d",
+              "distance": 0.4354400634765625,
+              "source_id": "kubernetes_deployments",
+              "source_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+            },
+            {
+              "chunk_id": "c8b65c7935bb1a719ba3bff3e337e72d5f8e780ec114b4883b9384caf9d903a3",
+              "distance": 0.4385455250740051,
+              "source_id": "kubernetes_termination_messages",
+              "source_url": "https://kubernetes.io/docs/tasks/debug/debug-application/determine-reason-pod-failure/"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
