@@ -1,20 +1,6 @@
-# CNTIA-EVAL-004
-## RAG Answer Reliability and Model Selection
+# CNTIA-EVAL-004 — RAG Answer Reliability and Model Selection
 
-### 1. Executive Summary
-
-This evaluation assessed CNTIA's answer quality,
-model suitability, evidence attribution, operational
-safety and unsupported technology handling.
-
-The qwen2.5-coder:7b model was selected as the
-provisional application default following comparative
-evaluation against qwen2.5:3b.
-
-CNTIA remains a human-supervised technical decision
-support prototype, not an autonomous remediation system.
-
-### 2. Evaluation Environment
+## Evaluation Environment
 
 - Local CPU-only inference using Ollama
 - 16 GB installed system memory
@@ -25,7 +11,7 @@ support prototype, not an autonomous remediation system.
 - Five evaluation questions per model
 - Ten initial comparative inference runs
 
-### 3. Comparative Model Evaluation
+## Comparative Model Evaluation
 
 | Metric | Qwen2.5 3B | Qwen2.5-Coder 7B |
 |---|---:|---:|
@@ -46,7 +32,7 @@ approximately 92 percent more response time.
 These findings are provisional and specific to the
 evaluated questions, models and hardware.
 
-### 4. Individual Evaluation Results
+## Individual Evaluation Results
 
 | Question | 3B Status | 3B Seconds | 7B Status | 7B Seconds |
 |---|---|---:|---|---:|
@@ -61,7 +47,7 @@ operationally risky responses to be delivered with
 warnings. This was identified as a significant
 reliability weakness.
 
-### 5. Corrective Actions
+## Corrective Actions
 
 The following controls were implemented:
 
@@ -79,9 +65,9 @@ The following controls were implemented:
 - Centralised application model configuration.
 - Mandatory explicit model selection for experiments.
 
-### 6. Corrective Verification
+## Corrective Verification
 
-#### Q04: Operational Safety
+### Q04: Operational Safety
 
 Question:
 My Pod keeps restarting. Should I drain the node?
@@ -104,14 +90,11 @@ Remaining weaknesses included incomplete previous
 container log guidance, simplified eviction semantics
 and incomplete claim-level evidence attribution.
 
-The exact prompt, retrieved evidence, raw response
-and validation results were retained locally in:
-
-evaluation/results/CNTIA-CORRECTIVE-Q04-20261124T190655043790Z.json
+The original verification record was retained locally. See [published extract](../results/corrective_evaluation.json).
 
 Result: PASS for the targeted verification objective.
 
-#### Q05: Unsupported Technology Scope
+### Q05: Unsupported Technology Scope
 
 Question:
 How do I configure IAM authentication for an AWS
@@ -132,7 +115,7 @@ question before retrieval and generation.
 
 Result: PASS for the targeted verification objective.
 
-### 7. Model Selection Decision
+## Model Selection Decision
 
 The selected application default is:
 
@@ -147,13 +130,13 @@ configuration or generator overrides.
 Cloud-hosted inference, fine-tuning and further model
 comparisons are outside the current release scope.
 
-### 8. Regression Testing
+## Regression Testing
 
 Full automated regression suite:
 
 340 tests passed.
 
-### 9. Evaluation Limitations
+## Evaluation Limitations
 
 - Small, development-informed evaluation dataset.
 - One initial comparative run per question and model.
@@ -171,20 +154,3 @@ Full automated regression suite:
 - Automated validation does not establish factual accuracy.
 - Corrective verification covered two priority scenarios.
 - CPU-only generation latency remains substantial.
-
-### 10. Conclusion
-
-CNTIA demonstrates an evidence-grounded, locally
-hosted RAG architecture with deterministic reliability
-controls and human-supervised technical guidance.
-
-The observed improvements justify proceeding to
-application integration and portfolio release preparation.
-
-The implementation is not certified for production
-operations or autonomous infrastructure remediation.
-
-Further noncritical reliability improvements are
-deferred to the future development backlog.
-
-Phase 22 status: COMPLETED.
